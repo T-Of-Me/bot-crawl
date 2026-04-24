@@ -1,0 +1,186 @@
+{
+  "product": "roundcube",
+  "year": "2025",
+  "version": "1.6.1",
+  "unique_cve": 11,
+  "cve_list": {
+    "CVE-2025-11187": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-11187"
+      ],
+      "poc": []
+    },
+    "CVE-2025-22254": {
+      "links": [
+        "https://services.nvd.nist.gov/rest/json/cves/2.0?cveId=CVE-2025-22254"
+      ],
+      "poc": []
+    },
+    "CVE-2025-38198": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-38198"
+      ],
+      "poc": []
+    },
+    "CVE-2025-49113": {
+      "links": [
+        "https://pentest-tools.com/vulnerabilities-exploits/roundcube-webmail-remote-code-execution_27200",
+        "https://www.linkedin.com/pulse/critical-webmail-exploit-cve-202549113-roundcube-tryhackme-hamdan-nubxf",
+        "https://cybersecurefox.com/en/critical-roundcube-webmail-vulnerability-cve-2025-49113-exposed-installations/",
+        "https://secpriyansh.medium.com/roundcube-cve-2025-49113-tryhackme-cd0c74c7045a",
+        "https://teamt5.org/tw/posts/alerts-of-exploiting-roundcube-webmail-cve-2025-49113/",
+        "https://github.com/CyberQuestor-infosec/CVE-2025-49113-Roundcube_1.6.10/blob/main/README.md",
+        "https://hackers-arise.com/critical-remote-code-execution-rce-in-roundcube-cve-2025-49113-your-email-is-not-safe/",
+        "https://talk.plesk.com/threads/roundcube-vulnerability-cve-2025-49113.378155/",
+        "https://undercodenews.com/critical-webmail-threat-cve-2025-49113-exploitation-in-roundcube-webmail-goes-live/",
+        "https://medium.com/@itsdavidmandal/cve-2025-49113-a-critical-rce-in-roundcube-webmail-267e257c1a79",
+        "https://darkwebinformer.com/cve-2025-49113-proof-of-concept-demonstrating-remote-code-execution-through-insecure-deserialization-in-roundcube/",
+        "https://teamt5.org/en/posts/alerts-of-exploiting-roundcube-webmail-cve-2025-49113/",
+        "https://nullsecurityx.codes/cve-2025-49113-roundcube-rce",
+        "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-49113.yaml",
+        "https://github.com/rxerium/CVE-2025-49113",
+        "https://hackerwasii.com/blog/roundcube-cve-2025-49113-tryhackme-walkthrough",
+        "https://security.archlinux.org/CVE-2025-49113",
+        "https://socradar.io/blog/cve-2025-49113-roundcube-vulnerability-rce/",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-49113",
+        "https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE",
+        "https://github.com/Yuri08loveElaina/CVE-2025-49113",
+        "https://github.com/hakaioffsec/CVE-2025-49113-exploit",
+        "https://buymeacoffee.com/notescatalog/critical-webmail-exploit-cve-2025-49113-roundcube-tryhackme-roundcube",
+        "https://www.vicarius.io/vsociety/posts/cve-2025-49113-roundcube-vulnerability-detection",
+        "https://github.com/00xCanelo/CVE-2025-49113",
+        "https://github.com/fearsoff-org/CVE-2025-49113/blob/main/CVE-2025-49113.php",
+        "https://www.youtube.com/watch?v=o1PlyPu5VDU",
+        "https://avleonov.com/2025/07/21/1562-about-remote-code-execution-roundcube-cve-2025-4/",
+        "https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE/blob/main/exploit.py",
+        "https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE/blob/main/README.md",
+        "https://github.com/rasool13x/exploit-CVE-2025-49113",
+        "https://securityvulnerability.io/vulnerability/CVE-2025-49113",
+        "https://infosecwriteups.com/roundcube-cve-2025-49113-22ec9ac88bce",
+        "https://cloud.projectdiscovery.io/library/CVE-2025-49113",
+        "https://github.com/fearsoff-org/CVE-2025-49113",
+        "https://github.com/hakaioffsec/CVE-2025-49113-exploit?tab=readme-ov-file",
+        "https://op-c.net/blog/roundcube-cve-2025-49113-critical-rce-exploited/",
+        "https://www.tenable.com/cve/CVE-2025-49113",
+        "https://github.com/Zuack55/Roundcube-1.6.10-Post-Auth-RCE-CVE-2025-49113-",
+        "https://cvefeed.io/vuln/detail/CVE-2025-49113",
+        "https://www.cve.news/cve-2025-49113/",
+        "https://advisories.gitlab.com/composer/roundcube/roundcubemail/CVE-2025-49113/",
+        "https://support.plesk.com/hc/en-us/articles/32537488344343-CVE-2025-49113-Vulnerability-in-Roundcube-on-Plesk-servers",
+        "https://aviatrix.ai/threat-research-center/roundcube-webmail-2025-cve-2025-49113-cve-2025-68461-exploitation/",
+        "https://www.cyber.gc.ca/en/alerts-advisories/vulnerability-impacting-roundcube-webmail-cve-2025-49113",
+        "https://www.ameeba.com/blog/cve-2025-49113-critical-vulnerability-in-roundcube-webmail-allows-remote-code-execution/",
+        "https://github.com/BiiTts/Roundcube-CVE-2025-49113",
+        "https://github.com/LeakForge/CVE-2025-49113",
+        "https://github.com/mssky9527/CVE-2025-49113-new",
+        "https://github.com/Ademking/CVE-2025-49113-nuclei-template",
+        "https://github.com/Zwique/CVE-2025-49113",
+        "https://osintteam.blog/cve-2025-49113-roundcube-1-6-10-remote-code-execution-0598e7944361",
+        "https://securityonline.info/cve-2025-49113-roundcube-rce-exploit-unveiled-the-swiss-army-knife-of-webmail-just-got-a-weaponized-blade/",
+        "https://github.com/Shadrack2023/RoundCube_CVE-2025-49113-exploit",
+        "https://feedly.com/cve/CVE-2025-49113",
+        "https://forums.opensuse.org/t/roundcube-cve-2025-49113-general-questions-about-our-release-life-cycles/185550",
+        "https://github.com/advisories/GHSA-8j8w-wwqc-x596",
+        "https://undercodetesting.com/roundcube-webmail-remote-code-execution-cve-2025-49113/"
+      ],
+      "poc": [
+        "https://pentest-tools.com/vulnerabilities-exploits/roundcube-webmail-remote-code-execution_27200",
+        "https://www.linkedin.com/pulse/critical-webmail-exploit-cve-202549113-roundcube-tryhackme-hamdan-nubxf",
+        "https://teamt5.org/tw/posts/alerts-of-exploiting-roundcube-webmail-cve-2025-49113/",
+        "https://undercodenews.com/critical-webmail-threat-cve-2025-49113-exploitation-in-roundcube-webmail-goes-live/",
+        "https://darkwebinformer.com/cve-2025-49113-proof-of-concept-demonstrating-remote-code-execution-through-insecure-deserialization-in-roundcube/",
+        "https://teamt5.org/en/posts/alerts-of-exploiting-roundcube-webmail-cve-2025-49113/",
+        "https://hackerwasii.com/blog/roundcube-cve-2025-49113-tryhackme-walkthrough",
+        "https://github.com/CyberQuestor-infosec/CVE-2025-49113-Roundcube_1.6.10",
+        "https://socradar.io/blog/cve-2025-49113-roundcube-vulnerability-rce/",
+        "https://github.com/hakaioffsec/CVE-2025-49113-exploit",
+        "https://buymeacoffee.com/notescatalog/critical-webmail-exploit-cve-2025-49113-roundcube-tryhackme-roundcube",
+        "https://github.com/00xCanelo/CVE-2025-49113",
+        "https://github.com/fearsoff-org/CVE-2025-49113/blob/main/CVE-2025-49113.php",
+        "https://avleonov.com/2025/07/21/1562-about-remote-code-execution-roundcube-cve-2025-4/",
+        "https://www.youtube.com/watch?v=o1PlyPu5VDU",
+        "https://github.com/rippsec/CVE-2025-49113-Roundcube-RCE/blob/main/exploit.py",
+        "https://github.com/rasool13x/exploit-CVE-2025-49113",
+        "https://www.broadcom.com/support/security-center/attacksignatures/detail?asid=35111",
+        "https://securityvulnerability.io/vulnerability/CVE-2025-49113",
+        "https://motasem-notes.net/critical-webmail-exploit-cve-2025-49113-in-roundcube-tryhackme-roundcube/",
+        "https://github.com/hakaioffsec/CVE-2025-49113-exploit?tab=readme-ov-file",
+        "https://op-c.net/blog/roundcube-cve-2025-49113-critical-rce-exploited/",
+        "https://github.com/BiiTts/Roundcube-CVE-2025-49113",
+        "https://aviatrix.ai/threat-research-center/roundcube-webmail-2025-cve-2025-49113-cve-2025-68461-exploitation/",
+        "https://www.cyber.gc.ca/en/alerts-advisories/vulnerability-impacting-roundcube-webmail-cve-2025-49113",
+        "https://github.com/mssky9527/CVE-2025-49113-new",
+        "https://github.com/Zwique/CVE-2025-49113",
+        "https://securityonline.info/cve-2025-49113-roundcube-rce-exploit-unveiled-the-swiss-army-knife-of-webmail-just-got-a-weaponized-blade/",
+        "https://github.com/Shadrack2023/RoundCube_CVE-2025-49113-exploit",
+        "https://feedly.com/cve/CVE-2025-49113",
+        "https://undercodetesting.com/roundcube-webmail-remote-code-execution-cve-2025-49113/"
+      ]
+    },
+    "CVE-2025-49844": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-49844"
+      ],
+      "poc": []
+    },
+    "CVE-2025-54821": {
+      "links": [
+        "https://www.cvedetails.com/cve/CVE-2025-54821/"
+      ],
+      "poc": []
+    },
+    "CVE-2025-64720": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-64720"
+      ],
+      "poc": []
+    },
+    "CVE-2025-65018": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-65018"
+      ],
+      "poc": []
+    },
+    "CVE-2025-68460": {
+      "links": [
+        "https://github.com/advisories/GHSA-365w-7p77-9f2q",
+        "https://cvetodo.com/cve/CVE-2025-68460",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-68460",
+        "https://www.tenable.com/cve/CVE-2025-68460"
+      ],
+      "poc": []
+    },
+    "CVE-2025-68461": {
+      "links": [
+        "https://aviatrix.ai/threat-research-center/roundcube-webmail-2025-cve-2025-49113-cve-2025-68461-exploitation/",
+        "https://cvetodo.com/cve/CVE-2025-68461",
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-68461",
+        "https://www.tenable.com/cve/CVE-2025-68461",
+        "https://www.linkedin.com/posts/ostorlab_cybersecurity-vulnerability-xss-activity-7440039498278686721-xwZn",
+        "https://github.com/advisories/GHSA-qqrg-hpxx-mmvw",
+        "https://github.com/gotr00t0day/CVE-2025-68461",
+        "https://www.action1.com/vulnerabilities/cve-2025-68461/",
+        "https://dbugs.ptsecurity.com/vulnerability/CVE-2025-68461",
+        "https://forum.hestiacp.com/t/roundcube-webmail-cve-2025-68461/20781",
+        "https://security.snyk.io/vuln/SNYK-PHP-ROUNDCUBEROUNDCUBEMAIL-14535454",
+        "https://asec.ahnlab.com/en/92691/",
+        "https://wnesecurity.com/cve-2025-68461/",
+        "https://dbugs.ptsecurity.com/vulnerability/PT-2025-51991",
+        "https://blog.ostorlab.co/cve-2025-68461-xss-roundcube.html",
+        "https://github.com/rxerium/CVE-2025-68461"
+      ],
+      "poc": [
+        "https://cvetodo.com/cve/CVE-2025-68461",
+        "https://www.action1.com/vulnerabilities/cve-2025-68461/",
+        "https://blog.ostorlab.co/cve-2025-68461-xss-roundcube.html",
+        "https://aviatrix.ai/threat-research-center/roundcube-webmail-2025-cve-2025-49113-cve-2025-68461-exploitation/"
+      ]
+    },
+    "CVE-2025-71232": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2025-71232"
+      ],
+      "poc": []
+    }
+  }
+}

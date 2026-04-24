@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.claude/
+ddg_progress_*.json
+hunt_*.log

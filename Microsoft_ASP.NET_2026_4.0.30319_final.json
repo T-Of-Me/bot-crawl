@@ -1,0 +1,73 @@
+{
+  "product": "Microsoft ASP.NET",
+  "year": "2026",
+  "version": "4.0.30319",
+  "unique_cve": 6,
+  "cve_list": [
+    {
+      "cve_id": "CVE-2026-23666",
+      "raw_links": [
+        "https://www.redpacketsecurity.com/cve-alert-cve-2026-23666-microsoft-microsoft-net-framework-3-5/",
+        "https://windowsforum.com/threads/cve-2026-23666-net-dos-why-microsoft-confidence-signals-real-risk.412927/"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://www.redpacketsecurity.com/cve-alert-cve-2026-23666-microsoft-microsoft-net-framework-3-5/"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-25667",
+      "raw_links": [
+        "https://feedly.com/cve/CVE-2026-25667"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://feedly.com/cve/CVE-2026-25667"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-26127",
+      "raw_links": [
+        "https://github.com/dotnet/announcements/issues/384"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-26130",
+      "raw_links": [
+        "https://github.com/advisories/GHSA-4vgm-c2wm-63mw",
+        "https://www.cvedetails.com/cve/CVE-2026-26130/",
+        "https://windowsforum.com/threads/cve-2026-26130-dos-in-asp-net-core-patch-march-2026-updates-and-mitigations.404641/",
+        "https://github.com/dotnet/aspnetcore/security/advisories/GHSA-4vgm-c2wm-63mw",
+        "https://github.com/dotnet/announcements/issues/385"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-26171",
+      "raw_links": [
+        "https://windowsforum.com/threads/cve-2026-26171-net-dos-why-microsoft-confidence-signals-patch-urgency.413101/"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://windowsforum.com/threads/cve-2026-26171-net-dos-why-microsoft-confidence-signals-patch-urgency.413101/"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33116",
+      "raw_links": [
+        "https://windowsforum.com/threads/cve-2026-33116-microsoft-confidence-signal-for-net-and-visual-studio-dos.412897/"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    }
+  ]
+}

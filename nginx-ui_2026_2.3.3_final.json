@@ -1,0 +1,371 @@
+{
+  "product": "nginx-ui",
+  "year": "2026",
+  "version": "2.3.3",
+  "unique_cve": 24,
+  "cve_list": [
+    {
+      "cve_id": "CVE-2026-1580",
+      "raw_links": [
+        "https://dbugs.ptsecurity.com/vulnerability/PT-2026-5760",
+        "https://github.com/kubernetes/kubernetes/issues/136677",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-1580/"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-22777",
+      "raw_links": [
+        "https://github.com/vulhub/vulhub/tree/master/comfyui/CVE-2026-22777",
+        "https://github.com/vulhub/vulhub/blob/master/comfyui/CVE-2026-22777/README.md"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-24061",
+      "raw_links": [
+        "https://github.com/vulhub/vulhub/tree/master/inetutils/CVE-2026-24061"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-24512",
+      "raw_links": [
+        "https://github.com/kubernetes/kubernetes/issues/136678"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-24513",
+      "raw_links": [
+        "https://www.miggo.io/vulnerability-database/cve/CVE-2026-24513",
+        "https://cvefeed.io/vuln/detail/CVE-2026-24513",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-24513/",
+        "https://github.com/kubernetes/kubernetes/issues/136679"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-24514",
+      "raw_links": [
+        "https://github.com/kubernetes/kubernetes/issues/136680"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-25253",
+      "raw_links": [
+        "https://github.com/vulhub/vulhub/tree/master/openclaw/CVE-2026-25253"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-25887",
+      "raw_links": [
+        "https://github.com/vulhub/vulhub/tree/master/chartbrew/CVE-2026-25887"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-27654",
+      "raw_links": [
+        "https://github.com/advisories/ghsa-6r46-2qjx-j5j3",
+        "https://github.com/califio/publications/tree/main/MADBugs/nginx-CVE-2026-27654",
+        "https://app.opencve.io/cve/CVE-2026-27654"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://github.com/califio/publications/tree/main/MADBugs/nginx-CVE-2026-27654"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-27944",
+      "raw_links": [
+        "https://github.com/Skynoxk/CVE-2026-27944",
+        "https://gist.github.com/alon710/7b887a63fd9e678d3f675d5cb828bfd9",
+        "https://github.com/weefunker/CVE-2026-27944-Lab/tree/main",
+        "https://www.acunetix.com/vulnerabilities/web/nginx-ui-information-disclosure-cve-2026-27944/",
+        "https://github.com/SourByte05/Vulnerability-Wiki-PoC/blob/main/2026/03/nginxUi-CVE-2026-27944-%E5%AF%86%E9%92%A5%E6%B3%84%E9%9C%B2/nginxUi-CVE-2026-27944-%E5%AF%86%E9%92%A5%E6%B3%84%E9%9C%B2.md",
+        "https://www.sentinelone.com/vulnerability-database/CVE-2026-27944/",
+        "https://github.com/google/tsunami-security-scanner-plugins/issues/808",
+        "https://github.com/benyG/vulhub_factory/blob/master/nginx-ui/CVE-2026-27944/README.md",
+        "https://dua2z3rr.github.io/posts/Snapped-Walkthrough/",
+        "https://systemweakness.com/poc-nginx-ui-cve-2026-27944-ff064c0c6596?source=rss----f20a9840e177---4",
+        "https://github.com/weefunker/CVE-2026-27944-Lab/community",
+        "https://www.miggo.io/vulnerability-database/cve/CVE-2026-27944",
+        "https://github.com/NULL200OK/CVE-2026-27944/blob/main/CVE-2026-27944.py",
+        "https://github.com/benyG/vulhub_factory/blob/master/nginx-ui/CVE-2026-27944/poc.py",
+        "https://pentest-tools.com/vulnerabilities-exploits/nginx-ui-233-information-disclosure_29008",
+        "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-27944.yaml",
+        "https://cvereports.com/reports/CVE-2026-27944",
+        "https://www.cvedetails.com/cve/CVE-2026-27944/",
+        "https://mystichackers.com/story/NjM",
+        "https://github.com/Threekiii/Awesome-POC/blob/master/Web应用漏洞/Nginx UI 未授权备份下载与加密密钥泄露漏洞 CVE-2026-27944.md",
+        "https://www.cve.news/cve-2026-27944/",
+        "https://github.com/weefunker/CVE-2026-27944-Lab/blob/main/README.md",
+        "https://securityvulnerability.io/vulnerability/CVE-2026-27944",
+        "https://cvefeed.io/vuln/detail/CVE-2026-27944",
+        "https://vulert.com/vuln-db/CVE-2026-27944",
+        "https://www.freebuf.com/articles/vuls/473270.html",
+        "https://github.com/vulhub/vulhub/tree/master/nginx-ui/CVE-2026-27944",
+        "https://github.com/benyG/vulhub_factory/tree/master/nginx-ui/CVE-2026-27944",
+        "https://github.com/NULL200OK/CVE-2026-27944",
+        "https://github.com/NULL200OK/-nginxui_discover",
+        "https://github.com/advisories/GHSA-g9w5-qffc-6762",
+        "https://github.com/Skynoxk/CVE-2026-27944/blob/main/README.md",
+        "https://www.tenable.com/cve/CVE-2026-27944",
+        "https://zeeklog.com/nginx-ui-quan-xian-rao-guo-yu-bei-fen-jie-mi-lou-dong-ke-neng-rcee-cve-2026-27944-fu-xian-yan-jiu/",
+        "https://integsec.com/blog/cve-2026-27944-nginx-ui-backup-exposure-what-it-means-for-your-business-and-how-to-respond",
+        "https://zerodaysignal.com/vulnerability/CVE-2026-27944",
+        "https://github.com/vulhub/vulhub/blob/master/nginx-ui/CVE-2026-27944/README.zh-cn.md",
+        "https://cyberleveling.com/blog/nginx-ui-vulnerability-cve-2026-27944",
+        "https://www.youtube.com/watch?v=zyTYOCYKXU8",
+        "https://github.com/NULL200OK/CVE-2026-27944/tree/main",
+        "https://github.com/vulhub/vulhub/blob/master/nginx-ui/CVE-2026-27944/README.md",
+        "https://community.sslcode.com.cn/69b0d5cd54b52172bc607771.html",
+        "https://www.runzero.com/blog/nginx-ui/",
+        "https://vulners.com/nuclei/NUCLEI:CVE-2026-27944",
+        "https://securityaffairs.com/189123/security/critical-nginx-ui-flaw-cve-2026-27944-exposes-server-backups.html",
+        "https://github.com/benyG/vulhub_factory/blob/master/nginx-ui/CVE-2026-27944/README.zh-cn.md",
+        "https://cyber.gov.rw/updates/article/alert-nginx-ui-cve-2026-27944-security-updates-march-2026/",
+        "https://advisories.gitlab.com/pkg/golang/github.com/0xjacky/nginx-ui/CVE-2026-27944/",
+        "https://github.com/Threekiii/Awesome-POC/blob/master/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Nginx%20UI%20%E6%9C%AA%E6%8E%88%E6%9D%83%E5%A4%87%E4%BB%BD%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%8A%A0%E5%AF%86%E5%AF%86%E9%92%A5%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E%20CVE-2026-27944.md",
+        "https://asec.ahnlab.com/en/92875/",
+        "https://github.com/vulhub/vulhub/blob/master/nginx-ui/CVE-2026-27944/poc.py",
+        "https://thecyberexpress.com/cve-2026-27944-nginx-ui-backup-vulnerability/",
+        "https://github.com/Threekiii/CVE/blob/master/2026.03/CVE-2026-27944%EF%BC%9ANginx%20UI%20%E5%A4%87%E4%BB%BD%E6%96%87%E4%BB%B6%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E.md"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://github.com/Skynoxk/CVE-2026-27944",
+        "https://github.com/weefunker/CVE-2026-27944-Lab/tree/main",
+        "https://github.com/SourByte05/Vulnerability-Wiki-PoC/blob/main/2026/03/nginxUi-CVE-2026-27944-%E5%AF%86%E9%92%A5%E6%B3%84%E9%9C%B2/nginxUi-CVE-2026-27944-%E5%AF%86%E9%92%A5%E6%B3%84%E9%9C%B2.md",
+        "https://dua2z3rr.github.io/posts/Snapped-Walkthrough/",
+        "https://systemweakness.com/poc-nginx-ui-cve-2026-27944-ff064c0c6596?source=rss----f20a9840e177---4",
+        "https://github.com/weefunker/CVE-2026-27944-Lab/community",
+        "https://github.com/benyG/vulhub_factory/blob/master/nginx-ui/CVE-2026-27944/poc.py",
+        "https://pentest-tools.com/vulnerabilities-exploits/nginx-ui-233-information-disclosure_29008",
+        "https://mystichackers.com/story/NjM",
+        "https://github.com/Threekiii/Awesome-POC/blob/master/Web应用漏洞/Nginx UI 未授权备份下载与加密密钥泄露漏洞 CVE-2026-27944.md",
+        "https://github.com/weefunker/CVE-2026-27944-Lab/blob/main/README.md",
+        "https://cvefeed.io/vuln/detail/CVE-2026-27944",
+        "https://github.com/NULL200OK/CVE-2026-27944",
+        "https://github.com/Skynoxk/CVE-2026-27944/blob/main/README.md",
+        "https://cyberleveling.com/blog/nginx-ui-vulnerability-cve-2026-27944",
+        "https://github.com/NULL200OK/CVE-2026-27944/tree/main",
+        "https://github.com/Threekiii/Awesome-POC/blob/master/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Nginx%20UI%20%E6%9C%AA%E6%8E%88%E6%9D%83%E5%A4%87%E4%BB%BD%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%8A%A0%E5%AF%86%E5%AF%86%E9%92%A5%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E%20CVE-2026-27944.md",
+        "https://github.com/vulhub/vulhub/blob/master/nginx-ui/CVE-2026-27944/poc.py",
+        "https://github.com/Threekiii/CVE/blob/master/2026.03/CVE-2026-27944%EF%BC%9ANginx%20UI%20%E5%A4%87%E4%BB%BD%E6%96%87%E4%BB%B6%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E.md"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-28753",
+      "raw_links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-28753",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-28753/"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-28755",
+      "raw_links": [
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-28755/",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-28755"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-3288",
+      "raw_links": [
+        "https://discuss.kubernetes.io/t/security-advisory-cve-2026-3288-ingress-nginx-rewrite-target-nginx-configuration-injection/34289",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-3288",
+        "https://github.com/SnailSploit/CVE-2026-3288"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33017",
+      "raw_links": [
+        "https://blog.canadianwebhosting.com/langflow-cve-2026-33017-rce-patch-guide/"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://blog.canadianwebhosting.com/langflow-cve-2026-33017-rce-patch-guide/"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33026",
+      "raw_links": [
+        "https://www.cvedetails.com/cve/CVE-2026-33026/",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-33026/",
+        "https://cvefeed.io/vuln/detail/CVE-2026-33026",
+        "https://iototsecnews.jp/2026/04/01/poc-exploit-code-published-for-nginx-ui-backup-restore-security-flaw/",
+        "https://cvereports.com/reports/CVE-2026-33026",
+        "https://dbugs.ptsecurity.com/vulnerability/PT-2026-29103",
+        "https://www.tenable.com/cve/CVE-2026-33026",
+        "https://github.com/advisories/GHSA-fhh2-gg7w-gwpq",
+        "https://www.wiz.io/vulnerability-database/cve/cve-2026-33026",
+        "https://cvemate.com/vulnerability/CVE-2026-33026",
+        "https://advisories.gitlab.com/pkg/golang/github.com/0xjacky/nginx-ui/CVE-2026-33026/",
+        "https://github.com/advisories/GHSA-fhh2-gg7w-gwpq/dependabot",
+        "https://vulmon.com/vulnerabilitydetails?qid=CVE-2026-33026",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-33026"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://iototsecnews.jp/2026/04/01/poc-exploit-code-published-for-nginx-ui-backup-restore-security-flaw/",
+        "https://www.wiz.io/vulnerability-database/cve/cve-2026-33026",
+        "https://dbugs.ptsecurity.com/vulnerability/PT-2026-29103"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33027",
+      "raw_links": [
+        "https://www.cvedetails.com/cve/CVE-2026-33027/",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-33027/",
+        "https://github.com/advisories/GHSA-m8p8-53vf-8357",
+        "https://blog.oxo.is/cve-2026-33027-nginx-ui-improper-path-validation-allows-recursive-deletion-of-the-nginx-configuration-directory/"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33028",
+      "raw_links": [
+        "https://advisories.gitlab.com/pkg/golang/github.com/uozi-tech/cosy/CVE-2026-33028/",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-33028/",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-33028",
+        "https://github.com/advisories/GHSA-m468-xcm6-fxg4",
+        "https://advisories.gitlab.com/pkg/golang/github.com/0xjacky/nginx-ui/CVE-2026-33028/",
+        "https://cvetodo.com/cve/CVE-2026-33028",
+        "https://www.tenable.com/cve/CVE-2026-33028",
+        "https://vulert.com/vuln-db/nginx-ui-has-race-condition-that-leads-to-persistent-data-corruption-and-service-collapse-in-github-",
+        "https://vuldb.com/vuln/354237",
+        "https://github.com/fkie-cad/nvd-json-data-feeds/blob/main/CVE-2026/CVE-2026-330xx/CVE-2026-33028.json",
+        "https://x.com/CVEnew/status/2039004509213536273",
+        "https://dbugs.ptsecurity.com/vulnerability/PT-2026-29089",
+        "https://cvefeed.io/vuln/detail/CVE-2026-33028",
+        "https://www.cvedetails.com/cve/CVE-2026-33028/"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33029",
+      "raw_links": [
+        "https://github.com/advisories/GHSA-cp8r-8jvw-v3qg",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-33029/",
+        "https://dbugs.ptsecurity.com/vulnerability/PT-2026-29090",
+        "https://www.cvedetails.com/cve/CVE-2026-33029/"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://dbugs.ptsecurity.com/vulnerability/PT-2026-29090"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33030",
+      "raw_links": [
+        "https://www.tenable.com/cve/CVE-2026-33030",
+        "https://vulners.com/osv/OSV:CVE-2026-33030",
+        "https://blog.oxo.is/cve-2026-33030-nginx-ui-unencrypted-storage-of-dns-api-tokens-and-acme-private-keys/",
+        "https://github.com/advisories/GHSA-5hf2-vhj6-gj9m",
+        "https://www.cvedetails.com/cve/CVE-2026-33030/",
+        "https://www.leakycreds.com/vulnerability/CVE-2026-33030",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-33030/",
+        "https://vulners.com/cvelist/CVELIST:CVE-2026-33030"
+      ],
+      "kept_links": [],
+      "poc_links": [
+        "https://www.leakycreds.com/vulnerability/CVE-2026-33030"
+      ],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33032",
+      "raw_links": [
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-33032/",
+        "https://blog.oxo.is/cve-2026-33032-nginx-ui-unauthenticated-mcp-endpoint-allows-remote-nginx-takeover/",
+        "https://github.com/advisories/GHSA-h6c2-x2m2-mwhf",
+        "https://securityvulnerability.io/vulnerability/CVE-2026-33032",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-33032",
+        "https://www.vulnbase.org/cve/CVE-2026-33032",
+        "https://securereading.com/nginx-ui-vulnerability-cve-2026-33032/",
+        "https://www.cvedetails.com/cve/CVE-2026-33032/",
+        "https://cvefeed.io/vuln/detail/CVE-2026-33032",
+        "https://www.tenable.com/cve/CVE-2026-33032",
+        "https://www.yazoul.net/advisory/cve/cve-2026-33032-nginx-ui-critical-authentication-bypass"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-33898",
+      "raw_links": [
+        "https://github.com/advisories/GHSA-453r-g2pg-cxxq"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-34197",
+      "raw_links": [
+        "https://github.com/vulhub/vulhub/blob/master/activemq/CVE-2026-34197/README.zh-cn.md",
+        "https://github.com/vulhub/vulhub/blob/master/activemq/CVE-2026-34197/README.md"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-34952",
+      "raw_links": [
+        "https://www.linkedin.com/posts/undercode-news_praisonai-authentication-bypass-cve-2026-activity-7448009616975810560-Sxuw"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    },
+    {
+      "cve_id": "CVE-2026-4342",
+      "raw_links": [
+        "https://github.com/kubernetes/kubernetes/issues/137893",
+        "https://discuss.kubernetes.io/t/security-advisory-cve-2026-4342-ingress-nginx-comment-based-nginx-configuration-injection/34349"
+      ],
+      "kept_links": [],
+      "poc_links": [],
+      "passed": false
+    }
+  ]
+}

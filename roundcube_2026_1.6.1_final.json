@@ -1,0 +1,127 @@
+{
+  "product": "roundcube",
+  "year": "2026",
+  "version": "1.6.1",
+  "unique_cve": 15,
+  "cve_list": {
+    "CVE-2026-25646": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-25646"
+      ],
+      "poc": []
+    },
+    "CVE-2026-25916": {
+      "links": [
+        "https://seclists.org/oss-sec/2026/q1/196",
+        "https://www.openwall.com/lists/oss-security/2026/02/23/1",
+        "https://github.com/advisories/GHSA-q3rv-p5xv-cfpq",
+        "https://security-tracker.debian.org/tracker/CVE-2026-25916",
+        "https://github.com/mbanyamer/CVE-2026-25916-Roundcube-Webmail-DOM-based-XSS-Exploit-via-SVG-href-Attribute",
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-25916/",
+        "https://dbugs.ptsecurity.com/vulnerability/PT-2026-7086",
+        "https://www.suse.com/security/cve/CVE-2026-25916.html",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-25916"
+      ],
+      "poc": [
+        "https://github.com/mbanyamer/CVE-2026-25916-Roundcube-Webmail-DOM-based-XSS-Exploit-via-SVG-href-Attribute"
+      ]
+    },
+    "CVE-2026-26079": {
+      "links": [
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-26079/",
+        "https://seclists.org/oss-sec/2026/q1/196",
+        "https://vulmon.com/vulnerabilitydetails?qid=CVE-2026-26079",
+        "https://www.openwall.com/lists/oss-security/2026/02/23/1",
+        "https://github.com/advisories/ghsa-pw24-qgf8-7qm8",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-26079",
+        "https://www.tenable.com/cve/CVE-2026-26079"
+      ],
+      "poc": [
+        "https://www.sentinelone.com/vulnerability-database/cve-2026-26079/"
+      ]
+    },
+    "CVE-2026-35537": {
+      "links": [
+        "https://github.com/advisories/GHSA-rxj3-rrwm-pj4r",
+        "https://advisories.gitlab.com/composer/roundcube/roundcubemail/CVE-2026-35537/"
+      ],
+      "poc": []
+    },
+    "CVE-2026-35538": {
+      "links": [
+        "https://www.tenable.com/cve/CVE-2026-35538",
+        "https://cvefeed.io/vuln/detail/CVE-2026-35538",
+        "https://advisories.gitlab.com/composer/roundcube/roundcubemail/CVE-2026-35538/",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-35538"
+      ],
+      "poc": []
+    },
+    "CVE-2026-35539": {
+      "links": [
+        "https://advisories.gitlab.com/composer/roundcube/roundcubemail/CVE-2026-35539/",
+        "https://github.com/advisories/GHSA-x4q5-8j5g-hpjc"
+      ],
+      "poc": []
+    },
+    "CVE-2026-35540": {
+      "links": [
+        "https://feedly.com/cve/CVE-2026-35540",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-35540"
+      ],
+      "poc": [
+        "https://feedly.com/cve/CVE-2026-35540"
+      ]
+    },
+    "CVE-2026-35541": {
+      "links": [
+        "https://www.nmmapper.com/nvd/cve/CVE-2026-35541/"
+      ],
+      "poc": []
+    },
+    "CVE-2026-35542": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-35542"
+      ],
+      "poc": []
+    },
+    "CVE-2026-35543": {
+      "links": [
+        "https://github.com/advisories/GHSA-j2g6-8rvg-7mf6"
+      ],
+      "poc": []
+    },
+    "CVE-2026-35544": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-35544",
+        "https://bugzilla.redhat.com/show_bug.cgi?id=CVE-2026-35544"
+      ],
+      "poc": []
+    },
+    "CVE-2026-35545": {
+      "links": [
+        "https://github.com/advisories/GHSA-w846-74jr-76cv",
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-35545"
+      ],
+      "poc": []
+    },
+    "CVE-2026-37980": {
+      "links": [
+        "https://vulert.com/vuln-db/CVE-2026-37980"
+      ],
+      "poc": []
+    },
+    "CVE-2026-39363": {
+      "links": [
+        "https://github.com/advisories/GHSA-p9ff-h696-f583"
+      ],
+      "poc": []
+    },
+    "CVE-2026-39912": {
+      "links": [
+        "https://nvd.nist.gov/vuln/detail/CVE-2026-39912",
+        "https://github.com/Chocapikk/CVE-2026-39912"
+      ],
+      "poc": []
+    }
+  }
+}
